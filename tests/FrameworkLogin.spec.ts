@@ -17,7 +17,7 @@ test('Invalid', async({page})=>{
     //screenshot
     await page.waitForTimeout(2000);
 
-    await page.screenshot({path:'screenshots/loginImage.png'});
+    //await page.screenshot({path:'screenshots/loginImage.png'});
 
 
     const invalid = new LoginPage(page)
