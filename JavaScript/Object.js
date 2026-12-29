@@ -2,7 +2,7 @@
 Object is collection of properties
 
 stored as key and value pairs
-It contain data wil multiple data type
+It contain data with multiple data type
 */
 //Object
 
