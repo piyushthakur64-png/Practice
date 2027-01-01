@@ -6,7 +6,7 @@ import{employeedetails} from '../Utils/Helper.ts'
 
 
 test('FrameworkAddEmployee', { tag: '@smoke' }, async ({page}) =>{
-    test.setTimeout(90_000);
+    //test.setTimeout(90_000);
 
     await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');
     const Frame = new LoginPage(page)
