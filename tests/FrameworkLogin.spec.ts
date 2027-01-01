@@ -2,7 +2,7 @@ import {test,expect} from '@playwright/test'
 import{LoginPage} from '../page/LoginPage'
 import testdata from '../testdata/testdata.json'  with { type: 'json' };
 import { exceldata } from '../Utils/Excel';
-test('Framework Login', async({page}) => {
+test('Framework Login', { tag: '@smoke' }, async({page}) => {
 
     await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');
 
@@ -12,7 +12,7 @@ await Frame.Login(testdata.validuser.username,testdata.validuser.password);
 
 });
 
-test('Invalid', async({page})=>{
+test('Invalid', { tag: '@smoke' }, async({page})=>{
     await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');
     //screenshot
     await page.waitForTimeout(2000);
@@ -27,7 +27,7 @@ test('Invalid', async({page})=>{
 });
 
 
-test('Required', async({page}) => {
+test('Required', { tag: '@smoke' }, async({page}) => {
 
     await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');
     const RequireFields = new LoginPage(page)
