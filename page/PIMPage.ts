@@ -41,8 +41,10 @@ readonly page:Page
     }
 
     async PIMFlow(firstName:string,LastName:string){
+        this.page.setDefaultTimeout(60_000);
         await this.ClickPIM.click();
         await this.Add.click();
+        await this.fname.waitFor({state: 'visible'});
         await this.fname.fill(firstName);
         await this.lname.fill(LastName);
         const employeeid = await this.storeempid
