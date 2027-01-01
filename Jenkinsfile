@@ -57,11 +57,16 @@ pipeline {
                 allowMissing: true
             ])
 
+            archiveArtifacts artifacts: 'test-results/**', allowEmptyArchive: true
+
+            // Disabled until an Allure installation is configured in Jenkins.
+            /*
             allure([
                 includeProperties: false,
                 jdk: '',
                 results: [[path: 'allure-results']]
             ])
+            */
         }
 
         success {
